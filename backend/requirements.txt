@@ -1,0 +1,142 @@
+# Core Django Framework
+
+Django==5.1.4
+
+asgiref==3.8.1
+
+sqlparse==0.5.1
+ 
+# Django REST Framework & API
+
+djangorestframework==3.15.2
+
+django-cors-headers==4.6.0
+
+drf-spectacular==0.29.0
+
+django-filter==24.3
+ 
+# JWT Authentication
+
+djangorestframework-simplejwt==5.5.1
+
+PyJWT==2.9.0
+ 
+# Database
+
+mysqlclient==2.2.7
+
+dj-database-url==2.1.0
+
+psycopg2-binary==2.9.11
+ 
+# Payment
+
+razorpay==2.0.0
+ 
+# File Processing & PDF
+
+openpyxl==3.1.5
+
+Pillow==10.4.0
+
+xhtml2pdf==0.2.17
+
+reportlab>=4.4.3
+
+html5lib==1.1
+
+pdfkit==1.0.0
+
+pdf2image==1.17.0
+
+pdfminer.six==20251107
+
+pdfplumber==0.11.8
+
+pypdf==3.17.4
+
+pypdfium2==4.30.0
+
+PyYAML==6.0.1
+ 
+# QR
+
+qrcode==7.4.2
+ 
+# Date
+
+python-dateutil==2.9.0.post0
+
+pytz==2024.2
+
+tzdata==2024.2
+
+tzlocal==5.3.1
+ 
+# HTTP
+
+requests==2.32.3
+
+urllib3==2.2.3
+
+certifi==2024.8.30
+
+idna==3.11
+
+charset-normalizer==3.4.4
+ 
+# ✅ FIXED DATA PACKAGES
+
+pandas==2.1.4
+
+numpy==1.26.4
+ 
+# Server
+
+gunicorn==23.0.0
+
+whitenoise==6.6.0
+ 
+# Env
+
+python-dotenv==1.0.1
+
+python-decouple==3.8
+ 
+# Security
+
+cryptography==41.0.7
+ 
+# XML
+
+lxml==6.0.0
+ 
+# Image/SVG
+
+svglib==1.6.0
+
+cffi==1.16.0
+ 
+# Cairo
+
+pycairo==1.25.1
+ 
+# Utils
+
+six==1.16.0
+
+packaging==23.2
+
+attrs==23.2.0
+
+click==8.1.7
+
+inflection==0.5.1
+ 
+# Optional
+
+cloudinary==1.41.0
+
+django-cloudinary-storage==0.3.0
+ 
